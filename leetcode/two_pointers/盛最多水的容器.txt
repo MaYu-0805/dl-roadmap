@@ -1,4 +1,4 @@
-两个指针指向的数字中较小值∗指针之间的距离
+两个指针指向的数字中较小值∗指针之间的距离,如果移动数字较大的那个指针，那么前者两个指针指向的数字中较小值不会增加，后者指针之间的距离会减小，那么这个乘积会减小,移动数字较大的那个指针是不合理的。因此移动数字较小的那个指针。
 class Solution:
     def maxArea(self, height: list[int]) -> int:
         l,r=0,len(height)-1
@@ -10,3 +10,4 @@ class Solution:
                 l+=1
             else:
                 r-=1
+	return ans
